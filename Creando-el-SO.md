@@ -64,7 +64,7 @@ Con esto manipulamos directamente la memoria VGA y caracter a caracter lo vamos 
 
 
 
-Esto se hace con un linker script. Creamos link.ld:
+Esto se hace con un linker script. Creamos link.LDB:
 
     ENTRY(start)
     SECTIONS
@@ -99,7 +99,7 @@ Esto se hace con un linker script. Creamos link.ld:
 
 Con esto definimos la posición de cada sección y el punto de entrada, start, que hemos definido en kernel.asm. Ahora ya podemos unir todo este mejunje:
 
-    gcc -o START.ELF kernel.o TEDOS_Main.o -Tlink.ld -nostdlib -fPIC -ffreestanding -lgcc
+    gcc -o START.ELF kernel.o TEDOS_Main.o -Tlink.LDB -nostdlib -fPIC -ffreestanding -lgcc
 
 
 Vamos al directorio superior y llamamos a una utilidad de creación ISOs con GRUB llamada grub-mkrescue
