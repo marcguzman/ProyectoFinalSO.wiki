@@ -1,6 +1,5 @@
-# Definiciones
+# Creacion del Sistema Operativo
 
-**sistema operativo **
 Conjunto de órdenes y programas que controlan los procesos básicos de una computadora y permiten el funcionamiento de otros programas.
 
 **GNU GRUB (GNU GRand Unified Bootloader) **
