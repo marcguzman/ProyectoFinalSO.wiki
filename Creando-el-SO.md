@@ -45,9 +45,9 @@ Más tarde llamamos a TEDOS_Main que es nuestra función en C del kernel. En el 
     as -o kernel.o -c kernel.asm
 
 
-Creamos un fichero llamado NextKernel_Main.c con el siguiente contenido:
+Creamos un fichero llamado TEDOS_Main.c con el siguiente contenido:
 
-    int NextKernel_Main()
+    int TEDOS_Main()
     {
     char *str = "TEDOS Hola Somos el Grupo Debian", *ch;
     unsigned short *vidmem = (unsigned short*) 0xb8000;
